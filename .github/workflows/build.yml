@@ -14,7 +14,7 @@ jobs:
           java-version: '17'
       - uses: gradle/actions/setup-gradle@v5
         with:
-          gradle-version: '9.1.0'
+                  gradle-version: '9.3.1'
       - run: gradle :app:assembleDebug --stacktrace
         working-directory: project
       - uses: actions/upload-artifact@v6
